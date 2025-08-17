@@ -1,0 +1,11 @@
+{
+  "name": "admin-portal",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": { "start": "electron ." },
+  "dependencies": {
+    "electron": "^31.0.0",
+    "socket.io-client": "^4.7.5",
+    "firebase": "^10.12.2"
+  }
+}

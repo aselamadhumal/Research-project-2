@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Interview Capture</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body{font-family:system-ui, sans-serif; margin:20px;}
+    .row{display:flex; gap:12px; flex-wrap:wrap; align-items:center;}
+    video{width: 420px; max-width: 100%; border-radius: 12px; border:1px solid #ccc;}
+    button{padding:10px; border-radius:10px; border:1px solid #333; cursor:pointer;}
+    .pill{display:inline-block; padding:4px 10px; border-radius:999px; border:1px solid #bbb; font-size:12px;}
+  </style>
+</head>
+<body>
+  <h2>Interview Capture</h2>
+  <p>This page only uses your microphone and webcam for confidence analysis. Please use headphones to avoid echo.</p>
+  <div class="row">
+    <span class="pill">Session: <b id="sid">-</b></span>
+    <span class="pill">Sending: <b id="send">No</b></span>
+    <span class="pill">Mic level: <b id="lvl">0.000</b></span>
+    <button id="openZoom">Open Zoom</button>
+  </div>
+  <div class="row" style="margin-top:12px">
+    <video id="cam" autoplay playsinline muted></video>
+  </div>
+
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <script src="./candidate.js" type="module"></script>
+</body>
+</html>
